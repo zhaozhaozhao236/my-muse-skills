@@ -1,0 +1,29 @@
+# My Muse Skills
+
+从日常实际工作里沉淀出来的 AI 助手技能，每个技能一个文件夹，`SKILL.md` 是本体。
+
+## 自创技能（本仓库收录）
+
+| 文件夹 | 中文标题 | 干什么 | 触发话术 |
+|---|---|---|---|
+| `intel-mac-app-picker` | Intel Mac 应用筛选 | 按真免费、Intel 通用包、系统版本、权限隐私逐项核实筛 Mac 应用，只报告不安装 | 「帮我筛 Mac 应用」「这个 Mac 软件我能装吗」 |
+| `camera-moves` | 运镜100招 | AI 视频100招运镜选招 + 可复制提示词，先定景别、终点占比写死 | 「运镜」「这段镜头怎么动」 |
+| `reference_video_replication` | 参考视频复刻 | 先逐秒拆原片，能力边界先说清，成片逐帧自检再交付 | 「照这个视频做」「一比一复刻」 |
+| `verified_ai_course_creation` | AI 课程制作 | 先查最新教程，操作实跑验证，买家视角查缺口，交付包齐全 | 「做一门 AI 课」 |
+| `delegated_account_registration` | 代注册账号 | 批准的平台逐个注册，邮箱验证码自己取，只在强制本人步骤时找用户 | 「帮我注册这个平台」 |
+| `domestic_post_compliance_check` | 国内发帖合规检查 | 标题正文话题封面字全查，发布后复查限流，低流量诊断 | 「发之前检查一下」「这篇会不会限流」 |
+| `external_tool_adoption` | 外部工具评估安装 | 先读完深比、说清前提限制、扫毒隔离验收、登记目录 | 「这个工具怎么样」「装这个技能」 |
+| `interactive_space_delivery` | 交互空间交付 | 照参考和真实数据做，手机尺寸逐页逐流程自检 | 「做个空间」「照这个做小程序」 |
+| `proxy_exit_node_delivery` | 代理节点交付 | 按纯净度速度目标筛选，间隔复测，配置校验后双端交付 | 「抽节点」「换出口」 |
+
+## 外部技能（只登记，不转载）
+
+以下技能来自外部作者，本地在用，但文件不在本仓库转载，请到原作者处获取：
+
+- OpenAI 官方技能：game-studio、hatch-pet、chatgpt-apps、jupyter-notebook、openai-docs、security-best-practices、security-threat-model
+- Google 官方：modern-web-guidance
+- 社区技能：muse-video（视频前期分镜）、china-city-promo（城市宣传片）、de-ai-writing（去 AI 味）、defect_discovery（挖 BUG）、xhs-virtual-product（小红书虚拟产品）、auto-xhs / douyin-mcp / wechat-official-account-ops / matrix-media（平台运营）、autoclip（AI 切片）、fast-voiceover（快速配音）、motion-transfer（动作迁移）、domestic-publish（国内发布备料）
+
+## License
+
+MIT（仅适用于本仓库自创技能文件）
