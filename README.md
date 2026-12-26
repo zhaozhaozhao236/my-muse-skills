@@ -30,6 +30,8 @@
 |---|---|---|---|---|
 | `cash-article-2-video` | X长文转口播短视频 | 文章拆选题→口播稿→免费中文配音→玻璃动效卡片渲染，16:9横屏带字幕；改造：edge-tts配音、30帧分段并行、不买ReelCue | 「把这篇长文转成视频」「文章转口播视频」 | bmz404/Cash-Article-2-Video，MIT |
 | `xubai-workbench` | 叙白工作台 | 零依赖纯前端个人工作台：看板/待办/打卡/笔记/记账OCR/快捷入口/番茄钟，数据存浏览器本地；改造：改名、快捷入口换魔搭/X/小红书/技能仓库 | 「打开叙白工作台」「我的工作台」 | yangyangyh-hub/workbuddy，MIT |
+| `code2video-lean` | 代码生视频精简版 | 最少代码一次写对程序化渲染动画/讲解/产品片，先关键帧拼图验看再整片渲一次，ffprobe终检；改造：竖屏规格+本地Blender/Remotion+魔搭CPU免费算力 | 「代码做视频」「程序化渲染」 | NVlabs/nanolize nano-code2video，Apache-2.0（自写改造，未转载原文件） |
+| `avatar-prompt-7section` | 数字人口型提示词七节 | 首帧+驱动音频+参考图保留等级，七节英文提示词可直接粘贴，口型由音频驱动不写台词 | 「数字人提示词」「让这张图开口说话」 | 魔搭 Vidu-S3-Avatar 创空间公开说明（自写改造） |
 
 ## License
 
