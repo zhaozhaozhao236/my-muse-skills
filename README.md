@@ -24,6 +24,12 @@
 - Google 官方：modern-web-guidance
 - 社区技能：muse-video（视频前期分镜）、china-city-promo（城市宣传片）、de-ai-writing（去 AI 味）、defect_discovery（挖 BUG）、xhs-virtual-product（小红书虚拟产品）、auto-xhs / douyin-mcp / wechat-official-account-ops / matrix-media（平台运营）、autoclip（AI 切片）、fast-voiceover（快速配音）、motion-transfer（动作迁移）、domestic-publish（国内发布备料）
 
+## 外部开源技能（拷贝改造后收录，附原许可证）
+
+| 文件夹 | 中文标题 | 干什么 | 触发话术 | 来源 |
+|---|---|---|---|---|
+| `cash-article-2-video` | X长文转口播短视频 | 文章拆选题→口播稿→免费中文配音→玻璃动效卡片渲染，16:9横屏带字幕；改造：edge-tts配音、30帧分段并行、不买ReelCue | 「把这篇长文转成视频」「文章转口播视频」 | bmz404/Cash-Article-2-Video，MIT |
+
 ## License
 
 MIT（仅适用于本仓库自创技能文件）
