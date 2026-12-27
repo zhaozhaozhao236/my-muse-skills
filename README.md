@@ -32,6 +32,7 @@
 | `xubai-workbench` | 叙白工作台 | 零依赖纯前端个人工作台：看板/待办/打卡/笔记/记账OCR/快捷入口/番茄钟，数据存浏览器本地；改造：改名、快捷入口换魔搭/X/小红书/技能仓库 | 「打开叙白工作台」「我的工作台」 | yangyangyh-hub/workbuddy，MIT |
 | `code2video-lean` | 代码生视频精简版 | 最少代码一次写对程序化渲染动画/讲解/产品片，先关键帧拼图验看再整片渲一次，ffprobe终检；改造：竖屏规格+本地Blender/Remotion+魔搭CPU免费算力 | 「代码做视频」「程序化渲染」 | NVlabs/nanolize nano-code2video，Apache-2.0（自写改造，未转载原文件） |
 | `avatar-prompt-7section` | 数字人口型提示词七节 | 首帧+驱动音频+参考图保留等级，七节英文提示词可直接粘贴，口型由音频驱动不写台词 | 「数字人提示词」「让这张图开口说话」 | 魔搭 Vidu-S3-Avatar 创空间公开说明（自写改造） |
+| `voiceover-qa` | 配音质检回译校验 | 本地语音识别把每段配音转回文字与原稿比相似度，数字念错必拦、多音字提醒试听，零费用 | 「配音质检」「检查配音」 | speechlab0210/video-production-skill，MIT（自写改造，未转载原文件） |
 
 ## License
 
