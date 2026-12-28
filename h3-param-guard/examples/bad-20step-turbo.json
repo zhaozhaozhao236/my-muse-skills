@@ -1,0 +1,1 @@
+{"steps":20,"turbo_lora":"minimax-h3-turbo-4step.safetensors","width":860,"height":1536,"duration":10,"mode":"Ref2VA","has_reference":false,"model_file":"minimax_h3_ref2va_int8_convrot.safetensors","gpu":"amd"}
