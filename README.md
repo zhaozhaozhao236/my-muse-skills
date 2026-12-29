@@ -34,6 +34,7 @@
 | `avatar-prompt-7section` | 数字人口型提示词七节 | 首帧+驱动音频+参考图保留等级，七节英文提示词可直接粘贴，口型由音频驱动不写台词 | 「数字人提示词」「让这张图开口说话」 | 魔搭 Vidu-S3-Avatar 创空间公开说明（自写改造） |
 | `voiceover-qa` | 配音质检回译校验 | 本地语音识别把每段配音转回文字与原稿比相似度，数字念错必拦、多音字提醒试听，零费用 | 「配音质检」「检查配音」 | speechlab0210/video-production-skill，MIT（自写改造，未转载原文件） |
 | `h3-param-guard` | H3参数守门 | H3生视频提交前查步数×Turbo LoRA匹配/AMD量化版/分辨率/时长/参考图，拦噪点废片 | 「H3参数检查」「跑H3前核参数」 | AtlasCloudAI/awesome-minimax-h3，CC BY 4.0（自写改造，未转载原文件） |
+| `h3-face-motion` | H3表情迁移守门 | Face Motion 表情/口型迁移提交前查 LoRA 变体×网格颜色模式成对、MFM 版本、触发词、帧率画布、真人脸与授权，拦配反白跑 | 「表情迁移」「Face Motion检查」 | Alissonerdx/Minimax-H3-ComfyUI Face Motion 指南 + ComfyUI-MFM Apache-2.0（自写改造，未转载原文件） |
 
 ## License
 
