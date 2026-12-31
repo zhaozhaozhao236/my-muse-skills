@@ -1,0 +1,2 @@
+python3 scripts/finish.py talk.mp4 talk-vertical.mp4
+# -> {"width":1080,"height":1920,"passed":true}
