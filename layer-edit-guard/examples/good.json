@@ -1,0 +1,18 @@
+{
+ "mode": "fill_edit",
+ "canvas_w": 1080,
+ "canvas_h": 1440,
+ "selection": {
+  "x": 200,
+  "y": 300,
+  "w": 480,
+  "h": 400,
+  "feather_px": 16
+ },
+ "prompt": "把桌上的杯子换成红色马克杯，其余不变",
+ "model": "qwen-image",
+ "commercial_use": true,
+ "output_as_new_layer": true,
+ "overwrite_original": false,
+ "seed": 42
+}

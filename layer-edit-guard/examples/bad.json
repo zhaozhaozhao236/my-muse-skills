@@ -1,0 +1,16 @@
+{
+ "mode": "fill_edit",
+ "canvas_w": 1080,
+ "canvas_h": 1440,
+ "selection": {
+  "x": 0,
+  "y": 0,
+  "w": 1200,
+  "h": 1440
+ },
+ "prompt": "",
+ "model": "fibo-2.0",
+ "commercial_use": true,
+ "output_as_new_layer": false,
+ "overwrite_original": true
+}

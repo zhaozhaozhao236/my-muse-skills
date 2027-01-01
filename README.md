@@ -37,6 +37,7 @@
 | `h3-face-motion` | H3表情迁移守门 | Face Motion 表情/口型迁移提交前查 LoRA 变体×网格颜色模式成对、MFM 版本、触发词、帧率画布、真人脸与授权，拦配反白跑 | 「表情迁移」「Face Motion检查」 | Alissonerdx/Minimax-H3-ComfyUI Face Motion 指南 + ComfyUI-MFM Apache-2.0（自写改造，未转载原文件） |
 
 | `clip-finish` | 视频成片一键收尾 | 一条命令转1080x1920竖屏+响度-14 LUFS+回读校验，默认不覆盖、密钥类文件名拒绝 | 「成片收尾」「转竖屏加响度」 | kajisho5/ffmpeg-skill，MIT（自写改造，未转载原文件） |
+| `layer-edit-guard` | 图层局部修图守门 | 只改一块先守门：模式/选区占比羽化/提示词必填/结果回新图层不覆盖原图/非商用权重商用拦截，退出码0/10/20 | 「局部修图」「只改这一块」 | phil-haderer/pxc，MIT or Apache-2.0（自写改造，未转载原文件） |
 
 ## License
 
